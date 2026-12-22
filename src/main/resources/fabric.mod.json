@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "jeipaintings",
+  "version": "${version}",
+  "name": "JEI Paintings",
+  "description": "Adds a JEI category that previews paintings.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "jei_mod_plugin": ["jeipaintings.PaintingJeiPlugin"] },
+  "depends": { "fabricloader": ">=0.20.1", "jei": "*" }
+}
